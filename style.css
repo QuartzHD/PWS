@@ -1,0 +1,123 @@
+body {
+    background-color: rgb(0,0,0);
+}
+
+#ocBackGround {
+    position: absolute;
+    top: 0px;
+    left: 50px;
+
+    image-rendering: pixelated;
+    border: black 3px solid;
+    border-left: white 3px solid;
+}
+
+#ocForeGround {
+    position: absolute;
+    top: 0px;
+    left: 50px;
+
+    image-rendering: pixelated;
+}
+
+#wfBackGround {
+    position: absolute;
+    top: 400px;
+    left: 50px;
+
+    image-rendering: pixelated;
+    border: black 3px solid;
+    border-left: white 3px solid;
+}
+
+#wfForeGround {
+    position: absolute;
+    top: 400px;
+    left: 50px;
+
+    image-rendering: pixelated;
+}
+
+#wfXAxis {
+    position: absolute;
+    top: 550px;
+    left: 50px;
+}
+
+#wfYAxis {
+    position: absolute;
+    top: 400px;
+    left: 10px;
+
+    image-rendering: pixelated;
+}
+
+#faBackGround {
+    position: absolute;
+    top: 0px;
+    left: 900px;
+
+    border: black 1px solid;
+    border-left: white 3px solid;
+
+    image-rendering: pixelated;
+}
+
+#faForeGround {
+    position: absolute;
+    top: 150px;
+    left: 900px;
+
+    image-rendering: pixelated;
+}
+
+#faXAxis {
+    position: absolute;
+    top: 300px;
+    left: 900px;
+
+    image-rendering: pixelated;
+}
+
+#faYAxis {
+    position: absolute;
+    top: 0px;
+    left: 860px;
+
+    image-rendering: pixelated;
+}
+
+#faInputLeft {
+    position: absolute;
+    top: 350px;
+    left: 900px;
+    width: 105px;
+    z-index: 1;
+}
+
+#faInputRight {
+    position: absolute;
+    top: 350px;
+    left: 1025px;
+    width: 105px;
+    z-index: 1;
+}
+
+#faInputButton {
+    position: absolute;
+    top: 350px;
+    left: 1150px;
+    z-index: 1;
+}
+
+#playButton {
+    position: absolute;
+    top: 350px;
+    left: 600px;
+}
+
+#pauseButton {
+    position: absolute;
+    top: 350px;
+    left: 670px;
+}

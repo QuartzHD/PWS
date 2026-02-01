@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <button type="button" id="playButton">Play</button>
+        <button type="button" id="pauseButton">Pause</button>
+        <input id="faInputLeft" type="number" placeholder="min. frequency">
+        <input id="faInputRight" type="number" placeholder="max. frequency">
+        <button id="faInputButton" type="button">Enter</button>
+
+        <canvas id="ocBackGround" width="500" height="300"></canvas>
+        <canvas id="ocForeGround" width="500" height="300"></canvas>
+
+        <canvas id="wfBackGround" width="500" height="300"></canvas>
+        <canvas id="wfForeGround" width="500" height="300"></canvas>
+        <canvas id="wfXAxis" width="500" height="10"></canvas>
+        <canvas id="wfYAxis" width="40" height="300"></canvas>
+
+        <canvas id="faBackGround" width="500" height="300"></canvas>
+        <canvas id="faForeGround" width="500" height="300"></canvas>
+        <canvas id="faXAxis" width="600" height="30"></canvas>
+        <canvas id="faYAxis" width="40" height="300"></canvas>
+        <script src="oscillator.js"></script>
+    </body>
+</html>
